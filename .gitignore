@@ -1,2 +1,4 @@
 course_root.txt
 .venv/
+.ipynb_checkpoints
+__pycache__

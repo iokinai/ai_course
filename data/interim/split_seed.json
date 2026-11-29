@@ -1,0 +1,8 @@
+{
+  "seed": 67,
+  "text_col": "utt",
+  "label_col": "intent",
+  "test_size": 0.2,
+  "train_size": 11630,
+  "test_size_actual": 2908
+}
