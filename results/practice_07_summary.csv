@@ -1,0 +1,9 @@
+experiment,dataset,seed,model_seed,n_train,n_val,hidden_size,parameters,optimizer,lr,epochs,sklearn_n_iter,regularization,C,dtype,device,train_accuracy,val_accuracy,gap,python_version,numpy_version,pandas_version,matplotlib_version,sklearn_version,torch_version
+neuron_linear,blobs_200,67,77,160,40,0,3,SGD,0.1,500,,none,,torch.float32,cpu,0.9812499881,1,-0.01875001192,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+sklearn_logreg,blobs_200,67,,160,40,0,3,lbfgs,,,8,L2,1,float64,cpu,0.98125,1,-0.01875,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+neuron_circles,circles_200,67,87,160,40,0,3,SGD,0.2,1000,,none,,torch.float32,cpu,0.5249999762,0.4499999881,0.07499998808,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+neuron_circles_long,circles_200,67,87,160,40,0,3,SGD,0.2,5000,,none,,torch.float32,cpu,0.5249999762,0.4499999881,0.07499998808,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+mlp_circles,circles_200,67,97,160,40,8,33,SGD,0.5,4000,,none,,torch.float32,cpu,1,1,0,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+mlp_no_activation,circles_200,67,97,160,40,8,33,SGD,0.5,4000,,none,,torch.float32,cpu,0.5249999762,0.4499999881,0.07499998808,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+mlp_train_check,circles_200,67,97,160,40,8,33,SGD,0.5,4000,,none,,torch.float32,cpu,1,1,0,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
+big_mlp,circles_60,67,107,40,20,256,1025,SGD,0.2,2000,,none,,torch.float32,cpu,1,1,0,3.12.16,2.5.3,3.0.5,3.11.2,1.9.1,2.14.0+cpu
